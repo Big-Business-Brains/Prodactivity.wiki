@@ -1,6 +1,4 @@
-This is the wiki for the Prodactivity repository. In here you will find all information and documentation relating to the Prodactivity app.
-
-## Prodactivity-Frontend
+## Prodactivity - Frontend
 This is where you can find all frontend code for Prodactivity, written using React Native.
 
 ### Build Instructions
